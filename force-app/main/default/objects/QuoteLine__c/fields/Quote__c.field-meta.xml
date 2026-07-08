@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+            <fullName>Quote__c</fullName>
+            <label>Quote</label>
+            <description>The parent quote this line item belongs to</description>
+            <type>MasterDetail</type>
+            <referenceTo>Quote__c</referenceTo>
+            <relationshipLabel>Quote Lines</relationshipLabel>
+            <relationshipName>QuoteLines</relationshipName>
+            <relationshipOrder>0</relationshipOrder>
+            <reparentableMasterDetail>false</reparentableMasterDetail>
+            <trackHistory>false</trackHistory>
+            <securityClassification>Public</securityClassification>
+            <complianceGroup>None</complianceGroup>
+            <writeRequiresMasterRead>false</writeRequiresMasterRead>
+        </CustomField>

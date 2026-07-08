@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+            <deploymentStatus>Deployed</deploymentStatus>
+            <description>Stores individual line items on a sales quote. Child records of Quote via master-detail relationship.</description>
+            <enableActivities>true</enableActivities>
+            <enableBulkApi>true</enableBulkApi>
+            <enableFeeds>true</enableFeeds>
+            <enableHistory>true</enableHistory>
+            <enableReports>true</enableReports>
+            <enableSearch>true</enableSearch>
+            <enableSharing>true</enableSharing>
+            <enableStreamingApi>true</enableStreamingApi>
+            <externalSharingModel>ControlledByParent</externalSharingModel>
+            <label>Quote Line</label>
+            <nameField>
+                <displayFormat>QL-{00000}</displayFormat>
+                <label>Quote Line Number</label>
+                <type>AutoNumber</type>
+            </nameField>
+            <pluralLabel>Quote Lines</pluralLabel>
+            <searchLayouts>
+                <searchFilterFields>NAME</searchFilterFields>
+                <searchResultsAdditionalFields>CREATED_DATE</searchResultsAdditionalFields>
+            </searchLayouts>
+            <sharingModel>ControlledByParent</sharingModel>
+            <visibility>Public</visibility>
+        </CustomObject>

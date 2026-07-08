@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+            <fullName>QuoteName__c</fullName>
+            <label>Quote Name</label>
+            <description>The display name of this quote</description>
+            <type>Text</type>
+            <length>255</length>
+            <required>true</required>
+            <trackHistory>false</trackHistory>
+            <securityClassification>Public</securityClassification>
+            <complianceGroup>None</complianceGroup>
+        </CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+            <fullName>BasePrice__c</fullName>
+            <label>Base Price</label>
+            <description>The base unit price for this product configuration</description>
+            <type>Currency</type>
+            <precision>18</precision>
+            <scale>2</scale>
+            <required>true</required>
+            <trackHistory>false</trackHistory>
+            <securityClassification>Public</securityClassification>
+            <complianceGroup>None</complianceGroup>
+        </CustomField>
